@@ -1,0 +1,6 @@
+mailbox,ham,spam,spam_share_%
+enron1,3672,1500,29.0
+enron2,4361,1496,25.5
+enron3,4012,1500,27.2
+enron4,1500,4500,75.0
+enron5,1500,3675,71.0

@@ -1,0 +1,28 @@
+{
+  "n_features": 30012,
+  "dropped_numeric": [
+    "n_emails",
+    "upper_ratio"
+  ],
+  "n_org_tokens_removed": 529,
+  "n_train": 17453,
+  "n_train_ham": 9914,
+  "n_train_spam": 7539,
+  "lr_C": 1000.0,
+  "rf_max_depth": null,
+  "rf_min_samples_leaf": 1,
+  "mlp_lr": 0.0003,
+  "mlp_wd": 0.01,
+  "mlp_params": 15450497,
+  "mlp_pos_weight": 1.3150285183711368,
+  "mlp_t_star_seed42": 0.8818944082260203,
+  "mlp_best_epoch": 2,
+  "mlp_epochs_run": 6,
+  "torch_version": "2.15.0+cpu",
+  "seeds": [
+    42,
+    1024,
+    2026
+  ],
+  "max_fpr": 0.01
+}
