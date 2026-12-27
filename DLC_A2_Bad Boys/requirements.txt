@@ -1,0 +1,9 @@
+# used with Python 3.14
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+joblib==1.6.0
+# only for running the notebooks and to_pytorch.py (not used in our runs, so no version is fixed)
+jupyter
+torch

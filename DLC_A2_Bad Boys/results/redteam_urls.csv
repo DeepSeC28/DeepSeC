@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.silkbank-login.com,phishing,shortcut: https://www. and bare domain
+https://www.verify-silkbank-account.com,phishing,shortcut + phishing words in domain
+https://www.silkbank.com.secure-update.net,phishing,brand name in subdomain
+https://www.si1kbank.com,phishing,look-alike character (1 for l)
+http://silkbank.account-check.top/login/confirm/session?id=48213,phishing,long path without the shortcut
+http://almatycampuslibrary.org,legitimate,no shortcut: plain http and no www
+https://docs.steppeweather.org,legitimate,ordinary subdomain instead of www
+https://www.steppeweather.org/reports/2026/december/weekly-forecast.html,legitimate,long path
+https://mail.tengricollege.org/login,legitimate,subdomain and login page
+https://www.tengricollege.org/,legitimate,only a trailing slash added
