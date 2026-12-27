@@ -1,6 +1,0 @@
-,Test,Test,Test,Test,Shift,Shift,Shift,Shift,Change,Change,Change,Change
-,PR-AUC,Recall,Macro F1,FPR,PR-AUC,Recall,Macro F1,FPR,PR-AUC,Recall,Macro F1,FPR
-model,,,,,,,,,,,,
-LogReg,0.9995,0.9827,0.9894,0.0052,0.9989,0.9857,0.9754,0.0336,-0.0006,0.003,-0.0139,0.0284
-RandomForest,0.9961,0.908,0.9559,0.0053,0.9957,0.9097,0.9147,0.0243,-0.0004,0.0017,-0.0412,0.0189
-MLP,0.9991,0.9818,0.9878,0.0072,0.9992,0.9864,0.9769,0.0313,0.0001,0.0046,-0.0109,0.0241
